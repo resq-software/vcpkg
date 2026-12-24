@@ -22,6 +22,3 @@ rules:
     ignore:
       - agentics-maintenance.yml
       - ai-auditor.lock.yml
-      - auto-triage-issues.lock.yml
-      - daily-secrets-analysis.lock.yml
-      - duplicate-code-detector.lock.yml
