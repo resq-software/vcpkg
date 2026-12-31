@@ -26,7 +26,8 @@
  * @brief Shared environment variable utilities for ResQ C++ services.
  *
  * Provides type-safe environment variable loading with defaults,
- * and URL scheme validation. Used by edge-aeai and strategic-dtsop.
+ * and URL scheme validation. Used by the edge autonomy and strategic
+ * planning services.
  */
 
 #ifndef RESQ_ENV_UTILS_HPP

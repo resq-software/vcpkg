@@ -24,7 +24,8 @@
  * - Path/line segment intersection detection
  *
  * This module implements AV-03 (Geofencing) control from the compliance catalog.
- * Used by strategic-dtsop to reject flight plans intersecting NFZ polygons.
+ * Used by the strategic planning service to reject flight plans intersecting
+ * NFZ polygons.
  *
  * @note All coordinates use WGS84 coordinate system
  */
