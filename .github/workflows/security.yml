@@ -33,7 +33,7 @@ jobs:
     # startup-fails for Dependabot's restricted context, which blocks Dependabot's own security
     # PRs. Dependabot already vetted the bump; push/schedule still scan the default branch.
     if: ${{ github.actor != 'dependabot[bot]' }}
-    uses: resq-software/.github/.github/workflows/security-scan.yml@df80d139e942121d69697d02d3c0f59604842054 # main
+    uses: resq-software/.github/.github/workflows/security-scan.yml@82b227209619868add6ca6ffaf86a2fc9659f897 # main
     with:
       # `languages` is deliberately omitted. It defaults to "[]", and
       # security-scan gates its CodeQL job on
