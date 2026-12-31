@@ -39,7 +39,7 @@ jobs:
       security-events: write
       pull-requests: read
       actions: read
-    uses: resq-software/.github/.github/workflows/required.yml@df80d139e942121d69697d02d3c0f59604842054  # main
+    uses: resq-software/.github/.github/workflows/required.yml@82b227209619868add6ca6ffaf86a2fc9659f897  # main
     with:
       lang: cpp
       cpp-os-list: '["ubuntu-latest","macos-latest","windows-latest"]'
@@ -82,7 +82,7 @@ jobs:
     if: >-
       ${{ github.actor != 'dependabot[bot]'
           || github.event.pull_request.user.login != 'dependabot[bot]' }}
-    uses: resq-software/.github/.github/workflows/private-name-guard.yml@03bd2fc8788be394d96edebcaceb3b3735bb2cbc # main
+    uses: resq-software/.github/.github/workflows/private-name-guard.yml@82b227209619868add6ca6ffaf86a2fc9659f897 # main
     secrets:
       PRIVATE_NAME_GUARD_TOKEN: ${{ secrets.PRIVATE_NAME_GUARD_TOKEN }}
 
@@ -182,7 +182,7 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Generate the SBOM (SPDX JSON)
-        uses: anchore/sbom-action@3ad7283483fc7af8ff2b4ea19663c2d5ca935e26 # v0.24.2
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: ${{ steps.port.outputs.dir }}
           format: spdx-json
